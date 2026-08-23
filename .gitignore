@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.streamlit/secrets.toml
+data/*.sqlite
+data/*.parquet
+data/raw/
+!data/analytics.db
+.idea/
+.vscode/
+*.log

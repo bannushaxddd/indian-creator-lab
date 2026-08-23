@@ -1,0 +1,124 @@
+# 100 Indian creators: 50 tech, 50 fashion / beauty / lifestyle.
+# YouTube handles are resolved at collect time (forHandle or youtube_id).
+# Instagram handles are stored for a later Graph API / Business Discovery phase.
+#
+# Handles can drift. `python -m src resolve` logs any that fail.
+
+tech:
+  - {name: Technical Guruji, handle: TechnicalGuruji, instagram: technicalguruji, language: hi, sub_niche: gadgets}
+  - {name: Trakin Tech, handle: TrakinTech, instagram: trakintech, language: en, sub_niche: gadgets}
+  - {name: Tech Burner, handle: TechBurner, instagram: techburner, language: en, sub_niche: gadgets}
+  - {name: Technology Gyan, handle: TechnologyGyan, instagram: manojsaru, language: hi, sub_niche: gadgets}
+  - {name: Tamil Tech, handle: TamilTechOfficial, instagram: tamiltechofficial, language: ta, sub_niche: gadgets}
+  - {name: Techno Ruhez, handle: TechnoRuhez, instagram: technoruhez, language: en, sub_niche: gadgets}
+  - {name: Gogi Tech, handle: gogi, instagram: gogitech, language: en, sub_niche: gadgets}
+  - {name: Beebom, handle: beebomco, instagram: beebomco, language: en, sub_niche: gadgets}
+  - {name: Geeky Ranjit, handle: geekyranjit, instagram: geekyranjit, language: en, sub_niche: gadgets}
+  - {name: TechWiser, handle: techwiser, instagram: techwiser, language: en, sub_niche: gadgets}
+  - {name: TechBar, handle: TechBar, instagram: techbar, language: hi, sub_niche: gadgets}
+  - {name: C4ETech, handle: C4ETech, instagram: c4etech, language: en, sub_niche: gadgets}
+  - {name: Gyan Therapy, handle: GyanTherapy, instagram: gyantherapy, language: hi, sub_niche: gadgets}
+  - {name: Technical Sagar, handle: technicalsagarindia, instagram: technicalsagar, language: hi, sub_niche: cybersecurity}
+  - {name: Technical Dost, handle: TechnicalDost, instagram: technicaldost, language: hi, sub_niche: gadgets}
+  - {name: SuperSaf, handle: SuperSaf, instagram: supersaf, language: en, sub_niche: gadgets}
+  - {name: 91mobiles, handle: 91mobiles, instagram: 91mobiles, language: en, sub_niche: gadgets}
+  - {name: iGyaan, handle: iGyaan, instagram: igyaan, language: en, sub_niche: gadgets}
+  - {name: Sharmaji Technical, handle: SharmajiTechnical, instagram: sharmajitechnical, language: hi, sub_niche: gadgets}
+  - {name: Gadgets 360, handle: Gadgets360, instagram: gadgets360, language: en, sub_niche: news}
+  - {name: Mr Perfect Tech, handle: MrPerfectTech, instagram: mrperfecttech, language: hi, sub_niche: gadgets}
+  - {name: GadgetsToUse, handle: GadgetsToUse, instagram: gadgetstouse, language: en, sub_niche: gadgets}
+  - {name: Gizmo Gyan, handle: GizmoGyan, instagram: gizmogyan, language: hi, sub_niche: gadgets}
+  - {name: Pratap G, handle: PratapGT, instagram: pratapg, language: te, sub_niche: gadgets}
+  - {name: My Smart Support, handle: MySmartSupport, instagram: mysmartsupport, language: hi, sub_niche: tutorials}
+  - {name: Prasad Tech in Telugu, handle: Prasadtechintelugu, instagram: prasadtechintelugu, language: te, sub_niche: gadgets}
+  - {name: Tech Master, handle: techmastershort, instagram: techmasterco, language: hi, sub_niche: shorts}
+  - {name: CodeWithHarry, handle: CodeWithHarry, instagram: codewithharry, language: hi, sub_niche: coding}
+  - {name: Apna College, handle: ApnaCollegeOfficial, instagram: apnacollegeofficial, language: hi, sub_niche: coding}
+  - {name: Love Babbar, handle: LoveBabbar1, instagram: lovebabbar1, language: hi, sub_niche: coding}
+  - {name: CodeHelp, handle: CodeHelp, instagram: codehelp, language: hi, sub_niche: coding}
+  - {name: Hitesh Choudhary, handle: HiteshCodeLab, instagram: hiteshchoudharyofficial, language: hi, sub_niche: coding}
+  - {name: Chai aur Code, handle: chaiaurcode, instagram: hiteshchoudharyofficial, language: hi, sub_niche: coding}
+  - {name: Kunal Kushwaha, handle: KunalKushwaha, instagram: kunal.kushwaha, language: en, sub_niche: coding}
+  - {name: Tanay Pratap, handle: tanaypratap, instagram: tanaypratap, language: en, sub_niche: coding}
+  - {name: Telusko, handle: Telusko, instagram: navinreddyofficial, language: en, sub_niche: coding}
+  - {name: Gate Smashers, handle: GateSmashers, instagram: gatesmashers, language: hi, sub_niche: cs-theory}
+  - {name: Jenny's Lectures, handle: JennyLecturesCSIT, instagram: jennyslectures, language: en, sub_niche: cs-theory}
+  - {name: takeUforward, handle: takeUforward, instagram: striver_79, language: en, sub_niche: dsa}
+  - {name: Krish Naik, handle: KrishNaik, instagram: krishnaik06, language: en, sub_niche: ai-ml}
+  - {name: CampusX, handle: campusx-official, instagram: campusx.official, language: hi, sub_niche: data-science}
+  - {name: codebasics, handle: codebasics, instagram: codebasicshub, language: en, sub_niche: data-science}
+  - {name: GeeksforGeeks, handle: GeeksforGeeksVideos, instagram: geeks_for_geeks, language: en, sub_niche: coding}
+  - {name: Fraz, handle: Fraz, instagram: frazmohammad, language: hi, sub_niche: dsa}
+  - {name: Anuj Bhaiya, handle: anujbhaiya, instagram: anuj.kumar.yadav, language: hi, sub_niche: coding}
+  - {name: Neso Academy, handle: NesoAcademy, instagram: nesoacademy, language: en, sub_niche: cs-theory}
+  - {name: WsCube Tech, handle: WsCubeTech, instagram: wscubetechindia, language: hi, sub_niche: coding}
+  - {name: College Wallah, handle: CollegeWallah, instagram: collegewallah, language: hi, sub_niche: coding}
+  - {name: Varun Mayya, handle: VarunMayya, instagram: varunmayya, language: en, sub_niche: ai-startups}
+  - {name: Simplilearn, handle: SimplilearnOfficial, instagram: simplilearn, language: en, sub_niche: courses}
+
+fashion:
+  - {name: Sejal Kumar, handle: sejalkumar7, instagram: sejalkumar1195, language: en, sub_niche: fashion}
+  - {name: Komal Pandey, handle: KomalPandey, youtube_id: UCx2JNgWJPPTBODN-U56O-tg, instagram: komalpandeyofficial, language: en, sub_niche: fashion}
+  - {name: Kritika Khurana, handle: kritikathatbohogirl, instagram: thatbohogirl, language: en, sub_niche: fashion}
+  - {name: Juhi Godambe, handle: JuhiGodambe, instagram: juhigodambe, language: en, sub_niche: fashion}
+  - {name: Shreya Jain, handle: shreyajain26, instagram: shreyajain26, language: en, sub_niche: beauty}
+  - {name: Perky Megs, handle: PerkymegsHindi, instagram: perkymegs, language: hi, sub_niche: lifestyle}
+  - {name: The Formal Edit, handle: TheFormalEdit, instagram: karrondhingra, language: en, sub_niche: mens-fashion}
+  - {name: Be Ghent, handle: BeGhent, instagram: rishiarora, language: en, sub_niche: mens-fashion}
+  - {name: Mayank Bhattacharya, handle: MayankBhattacharyaTV, instagram: mayankbhattacharya, language: en, sub_niche: mens-fashion}
+  - {name: Malvika Sitlani, handle: ThatGirlInVogue, instagram: malvikasitlani, language: en, sub_niche: beauty}
+  - {name: Mrunal Panchal, handle: MrunalPanchal, instagram: mrunalpanchal, language: en, sub_niche: beauty}
+  - {name: Jovita George, handle: jovitageorge, instagram: jovitageorge, language: en, sub_niche: beauty}
+  - {name: Niharika NM, handle: NiharikaNM, instagram: niharika_nm, language: en, sub_niche: lifestyle}
+  - {name: Dolly Singh, handle: DollySingh, instagram: dollysingh, language: en, sub_niche: lifestyle}
+  - {name: Prajakta Koli, handle: MostlySane, instagram: mostlysane, language: en, sub_niche: lifestyle}
+  - {name: Anaysa, handle: Anaysa, instagram: anaysa, language: en, sub_niche: beauty}
+  - {name: Shubhangi Anand, handle: ShubhangiAnand, instagram: shubhangianand, language: en, sub_niche: beauty}
+  - {name: Aashna Shroff, handle: AashnaShroff, instagram: aashnashroff, language: en, sub_niche: fashion}
+  - {name: Masoom Minawala, handle: MasoomMinawala, instagram: masoomminawala, language: en, sub_niche: fashion}
+  - {name: BeerBiceps, handle: BeerBiceps, instagram: beerbiceps, language: en, sub_niche: mens-lifestyle}
+  - {name: Flying Beast, handle: FlyingBeast, instagram: flyingbeast320, language: hi, sub_niche: lifestyle}
+  - {name: Mumbaiker Nikhil, handle: MumbaikerNikhil, instagram: mumbaikernikhil, language: hi, sub_niche: lifestyle}
+  - {name: Siddharth Batra, handle: SiddharthBatra, instagram: siddharth93batra, language: en, sub_niche: mens-fashion}
+  - {name: Kusha Kapila, handle: KushaKapila, instagram: kushakapila, language: en, sub_niche: lifestyle}
+  - {name: Santoshi Shetty, handle: SantoshiShetty, instagram: santoshishetty, language: en, sub_niche: fashion}
+  - {name: Roshni Bhatia, handle: HautePinkPretty, instagram: hautepinkpretty, language: en, sub_niche: fashion}
+  - {name: Shaurya Athley, handle: ShauryaAthley, instagram: shauryaathley, language: en, sub_niche: fashion}
+  - {name: Shruti Arjun Anand, handle: ShrutiArjunAnand, instagram: shrutiarjunanand, language: en, sub_niche: lifestyle}
+  - {name: Smitha Deepak, handle: SmithaDeepak, instagram: smithadeepak, language: en, sub_niche: beauty}
+  - {name: Box and Pleats, handle: boxandpleats, instagram: boxandpleats, language: en, sub_niche: fashion}
+  - {name: Indian Girl Trisha, handle: IndianGirlChannelTrisha, instagram: indiangirltrisha, language: en, sub_niche: fashion}
+  - {name: Diipa Khosla, handle: DiipaKhosla, instagram: diipakuller, language: en, sub_niche: fashion}
+  - {name: Navya Naveli Nanda, handle: NavyaNaveliNanda, instagram: navyanavelinanda, language: en, sub_niche: lifestyle}
+  - {name: The Bombay Blogger, handle: TheBombayBlogger, instagram: thebombaybloggerofficial, language: en, sub_niche: fashion}
+  - {name: Juvis, handle: juvis, instagram: juvis, language: en, sub_niche: fashion}
+  - {name: Perky Megs English, handle: Perkymegs, instagram: perkymegs, language: en, sub_niche: lifestyle}
+  - {name: FableStreet, handle: Fablestreet, instagram: fablestreet, language: en, sub_niche: fashion}
+  - {name: MensXP, handle: MensXP, instagram: mensxp, language: en, sub_niche: mens-fashion}
+  - {name: Jannat Zubair, handle: JannatZubair, instagram: jannatzubair29, language: en, sub_niche: lifestyle}
+  - {name: Avneet Kaur, handle: AvneetKaur, instagram: avneetkaur_13, language: en, sub_niche: lifestyle}
+  - {name: Anushka Sen, handle: AnushkaSen, instagram: anushkasen0408, language: en, sub_niche: lifestyle}
+  - {name: Ashnoor Kaur, handle: AshnoorKaur, instagram: kaurashnoor, language: en, sub_niche: lifestyle}
+  - {name: Shivani Gour, handle: ShivaniGour, instagram: shivanigour, language: en, sub_niche: fashion}
+  - {name: Kavya Jain, handle: iamkavyajain, instagram: iamkavyajain, language: en, sub_niche: fashion}
+  - {name: Style with Sherry, handle: stylewithsherry, instagram: stylewithsherry, language: en, sub_niche: fashion}
+  - {name: Aanchal Thakur, handle: AanchalThakur, instagram: aanchalthakur, language: en, sub_niche: lifestyle}
+  - {name: Sangamitra, handle: Sangamitra, instagram: sangamitra, language: en, sub_niche: fashion}
+  - {name: Nykaa, handle: Nykaa, instagram: mynykaa, language: en, sub_niche: beauty}
+  - {name: Mamaearth, handle: Mamaearth, instagram: mamaearth.in, language: en, sub_niche: beauty}
+  - {name: SUGAR Cosmetics, handle: SUGARCosmetics, instagram: sugarcosmetics, language: en, sub_niche: beauty}
+
+# Tried if a primary handle fails. Not counted toward the 100 unless used.
+tech_backup:
+  - {name: Edureka, handle: edurekaIN, instagram: edureka.in, language: en, sub_niche: courses}
+  - {name: Intellipaat, handle: Intellipaat, instagram: intellipaat, language: en, sub_niche: courses}
+  - {name: Scaler, handle: ScalerOfficial, instagram: scaler_official, language: en, sub_niche: coding}
+  - {name: Programming Knowledge, handle: ProgrammingKnowledge, instagram: programmingknowledge, language: en, sub_niche: coding}
+  - {name: C4ETech Hindi, handle: C4ETechHindi, instagram: c4etech, language: hi, sub_niche: gadgets}
+
+fashion_backup:
+  - {name: Anaysa Beauty, handle: anaysabeauty, instagram: anaysa, language: en, sub_niche: beauty}
+  - {name: Shreya Jain Makeup, handle: sjlovesjewelry, instagram: shreyajain26, language: en, sub_niche: beauty}
+  - {name: That Boho Girl, handle: thatbohogirl, instagram: thatbohogirl, language: en, sub_niche: fashion}
+  - {name: Komal Pandey Official, handle: komalpandeyofficial, instagram: komalpandeyofficial, language: en, sub_niche: fashion}
+  - {name: Lakme India, handle: LakmeIndia, instagram: lakmeindia, language: en, sub_niche: beauty}
