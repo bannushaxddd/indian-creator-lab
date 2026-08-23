@@ -1,79 +1,83 @@
 # Indian Creator Lab
 
-Upload a draft video and score it against **100 Indian YouTube creators** (50 tech, 50 fashion / beauty / lifestyle). The lab tabs show duration, titles, and outlier videos. Instagram is optional.
+**Live demo:** [know-stats.streamlit.app](https://know-stats.streamlit.app)
 
-Main screen: **Score my video**.
+Score a draft YouTube video against a lab of **100 Indian creators** — 50 tech, 50 fashion / beauty / lifestyle — and see how it compares on views, engagement, length, and title patterns.
 
-## Free deploy (Streamlit Community Cloud)
+Built for creators and analysts who want an estimate *before* publishing, not a vanity dashboard after the fact.
 
-Repo is set up for [share.streamlit.io](https://share.streamlit.io). Main file: `app/dashboard.py`.
+---
 
-1. Fork or open this GitHub repo.
-2. Go to https://share.streamlit.io and sign in with GitHub.
-3. **New app** → this repo → branch `main` → main file `app/dashboard.py`.
-4. Optional secrets (only if you want live YouTube recollect):
+## What it does
 
-```toml
-YOUTUBE_API_KEY = "AIza..."
-```
+1. **Score my video** — title, length, niche, subscriber count, optional upload. Returns an estimated view range, engagement, a typical-vs-outlier label, and the closest videos already in the lab.
+2. **Lab insights** — duration buckets, Shorts vs long-form, title-word lift, videos that beat *that creator’s own median* (so a 200k channel and Technical Guruji can be compared fairly).
+3. **Collectors** — YouTube Data API v3 snapshots (views, likes, comments over time). Instagram Graph API is optional and not required for scoring.
 
-The committed `data/analytics.db` is enough for scoring and dashboards. Do not put `.env` in git.
+The score is a comparison to this Indian watchlist, not a guarantee. Channel size still dominates. The useful output is the **range** and the **neighbours**, not a single magic number.
 
-## Keys
+---
 
-Full click-path: [SETUP.md](SETUP.md)
+## Stack
 
-| Platform | Free official link |
+| Layer | Choice |
 |---|---|
-| Enable YouTube Data API v3 | https://console.cloud.google.com/flows/enableapi?apiid=youtube.googleapis.com |
-| YouTube API key | https://console.cloud.google.com/apis/credentials |
-| Meta app (Instagram) | https://developers.facebook.com/apps/creation/ |
-| Instagram token (easiest) | https://developers.facebook.com/tools/explorer/ |
-| Instagram docs | https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/get-started |
+| App | Streamlit |
+| Data | SQLite (`data/analytics.db`) |
+| Collect | YouTube Data API v3 |
+| Features | pandas, duration / title / engagement rates |
+| Model | scikit-learn `HistGradientBoostingRegressor` on watchlist videos |
+| Video file | OpenCV (duration, aspect ratio) |
 
-YouTube is already collected if `python -m src doctor` shows YouTube OK.
+---
 
-Instagram needs a **Creator/Business** IG account linked to a Facebook Page, then a Graph API token with `instagram_basic`, `pages_show_list`, `pages_read_engagement`.
+## What’s in the lab
 
-```powershell
-python -m src set-key instagram PASTE_TOKEN
-python -m src instagram
+About **3,500 YouTube videos** from Indian gadget, coding, and fashion/beauty channels. Metrics stored as snapshots so the same video can be re-measured later.
+
+Public YouTube does not expose shares. Engagement here is `(likes + comments) / views`. Outlier score is `this video’s views / that creator’s median views`.
+
+---
+
+## Run locally
+
+```bash
+python -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+cp .env.example .env        # add YOUTUBE_API_KEY only if you want to refresh data
 streamlit run app/dashboard.py
 ```
 
-## Watchlist
+The committed database is enough to use **Score my video** and the charts. Refreshing the watchlist:
 
-**Tech (50)** — gadget reviewers + coding/AI teachers: Technical Guruji, Trakin Tech, Tech Burner, Beebom, Geeky Ranjit, CodeWithHarry, Apna College, takeUforward, Krish Naik, … (`config/creators.yaml`)
-
-**Fashion / beauty / lifestyle (50)** — Sejal Kumar, Komal Pandey, Kritika Khurana, Juhi Godambe, Shreya Jain, Malvika Sitlani, Aashna Shroff, Masoom Minawala, BeerBiceps, …
-
-Each row has a YouTube handle and an Instagram handle.
-
-## What it measures
-
-**YouTube:** views, likes, comments, duration, Short vs long-form, publish hour, title hooks, outlier score (this video ÷ that creator’s median views).
-
-**Instagram:** public likes, comments, views (when present), Reels vs feed, likes-per-follower, outlier vs that creator’s median likes. No competitor saves/shares/reach — Meta does not give those for other accounts.
-
-## Commands
-
-```powershell
-cd C:\Users\Admin\indian-creator-analytics
-.\.venv\Scripts\Activate.ps1
-
-python -m src doctor
+```bash
 python -m src youtube
-python -m src instagram
-python -m src analyze
-streamlit run app/dashboard.py
-
-# later days — YouTube velocity
 python -m src snapshot
+python -m src analyze
 ```
 
-## How to read it
+---
 
-- Compare **rates and outlier scores**, not raw views across niches.
-- Shorts/Reels and long-form are different products.
-- YouTube public view counting changed on **24 Aug 2026** (first-frame for long-form).
-- Title-word lift is correlation, not a posting recipe.
+## Project layout
+
+```
+app/dashboard.py      Streamlit UI (score + lab)
+src/youtube.py        Data API collector
+src/predict.py        Feature row, similar videos, view model
+src/features.py       Engagement, outlier, title hooks
+config/creators.yaml  50 tech + 50 fashion handles
+data/analytics.db     Lab snapshot used in production
+```
+
+---
+
+## Notes
+
+- YouTube public view counting changed on 24 Aug 2026 (first-frame for long-form). Don’t mix pre- and post-change views in one story without a flag.
+- Title-word lift is correlation. “budget” overperforming in this sample is not a posting rule.
+- Instagram collection needs a Meta token; the live app does not depend on it.
+
+---
+
+Bannusha Shaik · [github.com/bannushaxddd](https://github.com/bannushaxddd)
